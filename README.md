@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 About Me<br><br>Hi! I'm a passionate developer who enjoys exploring new technologies, solving problems, and building projects that turn ideas into reality. I'm always eager to learn, experiment, and improve my skills while contributing to the developer community.<br><br>Welcome to my GitHub profile! 🚀
+Hi! I'm a passionate developer who enjoys exploring new technologies, solving problems, and building projects that turn ideas into reality. I'm always eager to learn, experiment, and improve my skills while contributing to the developer community.<br><br>Welcome to my GitHub profile! 🚀
 
 
 ## 🌐 Socials:
